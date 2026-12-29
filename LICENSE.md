@@ -27,8 +27,8 @@ Any commercial entity, corporation, or organization that exceeds **$1,000,000 US
 
 **Commercial Licensing Contact:**
 To execute a Commercial License Agreement or request enterprise terms, contact:
-* **Author / Licensor:** [YOUR FULL NAME]
-* **Email:** [YOUR EMAIL ADDRESS]
+* **Author / Licensor:** Victor Violaris
+* **Email:** victorbluejay@proton.me
 * **Patent Status:** [Insert "Patent Pending — U.S. Provisional Application No. XX/XXX,XXX" once filed, or remove line prior to filing]
 
 ---
